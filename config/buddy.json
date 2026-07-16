@@ -1,0 +1,12 @@
+{
+  "headless": false,
+  "viewport": { "width": 1280, "height": 720 },
+  "timeout": 30000,
+  "slowMo": 100,
+  "ai": {
+    "enabled": true,
+    "endpoint": "http://localhost:11434",
+    "model": "gemma4:26b-a4b-it-qat",
+    "timeout": 180000
+  }
+}
